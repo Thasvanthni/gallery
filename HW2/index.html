@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Art Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎨 Online Art Gallery</h1>
+  <p>Hover over an artwork to preview it above.</p>
+
+  <!-- Main display area -->
+  <div id="image">Hover over an artwork below to display here.</div>
+
+  <!-- Thumbnails -->
+  <div class="preview">
+    <img src="https://media.istockphoto.com/id/809971888/photo/night-sky-landscape.jpg?s=612x612&w=0&k=20&c=ku3RWu4DQ8ErN-KbT1Act72LMocTwSAAm3UDkLiako0=" alt="Starry Night by Vincent van Gogh" onmouseover="upDate(this)" onmouseout="undo()">
+    <img src="https://m.media-amazon.com/images/I/81s56Kro0EL._AC_UF894,1000_QL80_.jpg" alt="Mona Lisa by Leonardo da Vinci" onmouseover="upDate(this)" onmouseout="undo()">
+    <img src="https://i.guim.co.uk/img/media/8a840f693b91fe67d42555b24c6334e9298f4680/251_1497_2178_1306/master/2178.jpg?width=1200&quality=85&auto=format&fit=max&s=9cf966f03ed4359b5746b36a36d83cdc" alt="The Scream by Edvard Munch" onmouseover="upDate(this)" onmouseout="undo()">
+    <img src="https://www.mauritshuis.nl/media/k4yjr1yz/0670_framed.jpg" alt="Girl with a Pearl Earring by Johannes Vermeer" onmouseover="upDate(this)" onmouseout="undo()">
+    <img src="https://miro.medium.com/1*aj7olHU0HikYoWwhZipTcg.jpeg" alt="The Persistence of Memory by Salvador Dalí" onmouseover="upDate(this)" onmouseout="undo()">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
